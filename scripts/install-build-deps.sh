@@ -52,7 +52,7 @@ $APT_COMMAND install -y --no-install-recommends \
     libkf6notifications-dev \
     libopencv-dev \
     libleptonica-dev \
-    libtesseract-dev \
+
     lintian \
     qml6-module-qt5compat-graphicaleffects \
     qml6-module-qtquick-controls \
